@@ -1,0 +1,8 @@
+C:\Users\Lenovo\Desktop\labaproga\laba6proga\laba6proga\bin\Debug\laba6proga.exe.config
+C:\Users\Lenovo\Desktop\labaproga\laba6proga\laba6proga\bin\Debug\laba6proga.exe
+C:\Users\Lenovo\Desktop\labaproga\laba6proga\laba6proga\bin\Debug\laba6proga.pdb
+C:\Users\Lenovo\Desktop\labaproga\laba6proga\laba6proga\obj\Debug\laba6proga.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\labaproga\laba6proga\laba6proga\obj\Debug\laba6proga.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\labaproga\laba6proga\laba6proga\obj\Debug\laba6proga.exe
+C:\Users\Lenovo\Desktop\labaproga\laba6proga\laba6proga\obj\Debug\laba6proga.pdb
+C:\Users\Lenovo\Desktop\labaproga\laba6proga\laba6proga\obj\Debug\laba6proga.exe.config
